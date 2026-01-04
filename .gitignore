@@ -31,3 +31,7 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Local Configuration Overrides ###
+# Uncomment the line below if you want to keep your local application.properties private
+# src/main/resources/application-local.properties
