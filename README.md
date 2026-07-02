@@ -34,8 +34,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/bookstore.git
-cd bookstore
+git clone https://github.com/engr-muhammad-mansoor/bookstore-.git
+cd bookstore-
 ```
 
 ### 2. Database Setup
@@ -213,8 +213,8 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 👤 Author
 
 **M. Mansoor**
-- Portfolio: [Your Portfolio Link]
-- Email: [Your Email]
+- GitHub: [@engr-muhammad-mansoor](https://github.com/engr-muhammad-mansoor)
+- Email: muhammadmansoor417@gmail.com
 
 ## 🙏 Acknowledgments
 
